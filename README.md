@@ -33,7 +33,7 @@ Theme names: `juices`, `marbles`, `vases`, `desserts`, `ice`.
 |---|---|---|
 | `danger_seconds` | Seconds a piece must sit past the line before the round ends | 0.5 |
 | `switch_grace_seconds` | After switching to a fuller theme and choosing Continue: seconds with no game over | 3.0 |
-| `full_warn_margin`, `full_warn_cover` | When the "table almost full" warning appears | 80, 0.4 |
+| `full_warn_margin` | After a theme switch, warn "table almost full" only if the switch pushed a piece this close to the line (v32 on; `full_warn_cover` is only used by v31 and is set to 1.0 to turn it off) | 30 |
 | `upgrade_offer_seconds` | How long an upgrade bubble stays | 60 |
 | `upgrade_offer_cooldown` | Seconds before each side can show another bubble | 60 |
 | `upgrade_offer_ad_max_tier` | Highest bubble tier that can be paid for with a video | 8 |

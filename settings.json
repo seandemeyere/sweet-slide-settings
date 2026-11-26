@@ -4,8 +4,8 @@
   "values": {
     "danger_seconds": 0.5,
     "switch_grace_seconds": 3.0,
-    "full_warn_margin": 80.0,
-    "full_warn_cover": 0.4,
+    "full_warn_margin": 30.0,
+    "full_warn_cover": 1.0,
     "upgrade_offer_seconds": 60.0,
     "upgrade_offer_cooldown": 60.0,
     "upgrade_offer_ad_max_tier": 8,
