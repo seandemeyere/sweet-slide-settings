@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "min_build": 30,
+  "values": {
+    "danger_seconds": 0.5,
+    "switch_grace_seconds": 3.0,
+    "full_warn_margin": 80.0,
+    "full_warn_cover": 0.4,
+    "upgrade_offer_seconds": 60.0,
+    "upgrade_offer_cooldown": 60.0,
+    "upgrade_offer_ad_max_tier": 8,
+    "combo_max": 20,
+    "free_gem_ads_per_day": 5,
+    "free_gem_ad_amount": 20,
+    "level_up_gems": 10,
+    "coin_pack_small": [500, 100],
+    "coin_pack_medium": [3000, 500],
+    "coin_pack_large": [7500, 1000],
+    "upgrade_videos": [1, 2, 3, 4, 5],
+    "ad_min_gap": 180.0,
+    "ad_max_wait": 300.0,
+    "ad_every_n_levelups": 2
+  },
+  "themes": {}
+}
