@@ -16,7 +16,7 @@
     "coin_pack_small": [500, 100],
     "coin_pack_medium": [3000, 500],
     "coin_pack_large": [7500, 1000],
-    "upgrade_videos": [1, 2, 3, 4, 5],
+    "upgrade_videos": [1, 1, 2, 2, 3],
     "ad_min_gap": 180.0,
     "ad_max_wait": 300.0,
     "ad_every_n_levelups": 2
