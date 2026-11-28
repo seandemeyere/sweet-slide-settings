@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 3,
   "min_build": 30,
   "values": {
     "danger_seconds": 0.5,
@@ -37,6 +37,14 @@
     "ad_every_n_levelups": 2,
     "santa_months": [
       11
+    ],
+    "santa_from": [
+      11,
+      28
+    ],
+    "santa_to": [
+      12,
+      31
     ]
   },
   "themes": {}
