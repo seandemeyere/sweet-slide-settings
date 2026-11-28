@@ -13,13 +13,32 @@
     "free_gem_ads_per_day": 5,
     "free_gem_ad_amount": 20,
     "level_up_gems": 10,
-    "coin_pack_small": [500, 100],
-    "coin_pack_medium": [3000, 500],
-    "coin_pack_large": [7500, 1000],
-    "upgrade_videos": [1, 1, 2, 2, 3],
+    "coin_pack_small": [
+      500,
+      100
+    ],
+    "coin_pack_medium": [
+      3000,
+      500
+    ],
+    "coin_pack_large": [
+      7500,
+      1000
+    ],
+    "upgrade_videos": [
+      1,
+      1,
+      2,
+      2,
+      3
+    ],
     "ad_min_gap": 180.0,
     "ad_max_wait": 300.0,
     "ad_every_n_levelups": 2
   },
-  "themes": {}
+  "themes": {},
+  "santa_months": [
+    11,
+    12
+  ]
 }
