@@ -42,3 +42,24 @@ Theme names: `juices`, `marbles`, `vases`, `desserts`, `ice`.
 | `upgrade_videos` | Videos per building upgrade, Juice Bar to Crystal Cavern | 1, 2, 3, 4, 5 |
 | `ad_every_n_levelups`, `ad_max_wait`, `ad_min_gap` | Forced ad timing | 2, 300 s, 180 s |
 | `level_up_gems` | Gems for each level up | 10 |
+
+## Announcements and sales (build 43 and newer)
+
+Add these next to `"values"` and `"themes"` in settings.json. The home screen shows the slides that are on and within their dates, at most once each time the game is opened. Pictures are PNG or JPG files on the website (https links only).
+
+```json
+"announcements": [
+  { "id": "xmas_2026", "on": true, "from": "2026-12-01", "to": "2026-12-25",
+    "title": "Merry Christmas!", "text": "Santa flies over the town all December.",
+    "image": "https://sunshineandstorm.com/news/xmas.png",
+    "button": "See the sale", "action": "sale:xmas_pack" }
+],
+"sales": [
+  { "id": "xmas_pack", "on": true, "from": "2026-12-01", "to": "2026-12-26",
+    "title": "Christmas Pack", "product": "com.sunshineandstorm.sweetslide.xmaspack",
+    "price": "$4.99", "tag": "50% off", "image": "https://sunshineandstorm.com/news/pack.png",
+    "contents": { "gems": 2000, "coins": 5000, "all_boosters": 1 } }
+]
+```
+
+Button actions: `store:<https link>` opens a link (App Store page, website), `screen:shop|daily|themes|scores|boards` opens that screen, `sale:<id>` opens that sale. Sale contents can be any of gems, coins, all_boosters, hammer, shake, bomb, tier_up and `"no_ads": true`. Purchases are still test purchases until store payments are connected; the `product` id is what the store will sell.
