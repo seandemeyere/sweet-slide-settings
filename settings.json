@@ -1,5 +1,5 @@
 {
-  "version": 3,
+  "version": 4,
   "min_build": 30,
   "values": {
     "danger_seconds": 0.5,
@@ -43,6 +43,14 @@
       28
     ],
     "santa_to": [
+      12,
+      31
+    ],
+    "winter_from": [
+      11,
+      30
+    ],
+    "winter_to": [
       12,
       31
     ]
