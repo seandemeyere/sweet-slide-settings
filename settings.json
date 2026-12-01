@@ -1,5 +1,5 @@
 {
-  "version": 4,
+  "version": 5,
   "min_build": 30,
   "values": {
     "danger_seconds": 0.5,
@@ -36,7 +36,7 @@
     "ad_max_wait": 300.0,
     "ad_every_n_levelups": 2,
     "santa_months": [
-      11
+      12
     ],
     "santa_from": [
       11,
