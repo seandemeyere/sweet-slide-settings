@@ -1,5 +1,5 @@
 {
-  "version": 6,
+  "version": 7,
   "min_build": 30,
   "values": {
     "danger_seconds": 0.5,
@@ -65,7 +65,7 @@
       "title": "Christmas is here!",
       "text": "Watch 3 videos to unlock the Christmas theme: Santa, twinkling lights and a snowy night-time town!",
       "button": "Unlock now",
-      "action": "screen:themes",
+      "action": "screen:seasonal",
       "frame": "christmas",
       "hide_if_unlocked": "christmas"
     }
