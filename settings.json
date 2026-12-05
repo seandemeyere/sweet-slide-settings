@@ -1,5 +1,5 @@
 {
-  "version": 7,
+  "version": 8,
   "min_build": 30,
   "values": {
     "danger_seconds": 0.5,
@@ -53,7 +53,8 @@
     "winter_to": [
       12,
       31
-    ]
+    ],
+    "night_from_hour": 12
   },
   "themes": {},
   "announcements": [
