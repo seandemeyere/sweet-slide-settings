@@ -1,5 +1,5 @@
 {
-  "version": 5,
+  "version": 6,
   "min_build": 30,
   "values": {
     "danger_seconds": 0.5,
@@ -55,5 +55,19 @@
       31
     ]
   },
-  "themes": {}
+  "themes": {},
+  "announcements": [
+    {
+      "id": "xmas_unlock_2026",
+      "on": true,
+      "from": "2026-12-05",
+      "to": "2026-12-31",
+      "title": "Christmas is here!",
+      "text": "Watch 3 videos to unlock the Christmas theme: Santa, twinkling lights and a snowy night-time town!",
+      "button": "Unlock now",
+      "action": "screen:themes",
+      "frame": "christmas",
+      "hide_if_unlocked": "christmas"
+    }
+  ]
 }
